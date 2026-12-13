@@ -1,0 +1,6 @@
+Metric,Guide_Low,Guide_High,Actual,Guide_Midpoint,Variance_vs_Midpoint,Position,Gap_to_Range
+Net Sales ($M),21000.0,21400.0,21764.0,21200.0,564.0,Above range,364.0
+Comparable Sales Change (%),-2.0,-0.5,1.5,-1.25,2.75,Above range,2.0
+Adjusted EBITDA (% of Total Revenue),8.4,8.6,8.142876088590247,8.5,-0.35712391140975264,Below range,-0.257123911409753
+Core Adjusted EBITDA (% of Total Revenue),8.0,8.2,7.930683877812653,8.1,-0.1693161221873467,Below range,-0.06931612218734706
+Adjusted Diluted EPS ($),2.05,2.25,2.32,2.15,0.16999999999999993,Above range,0.06999999999999984
